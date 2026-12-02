@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>CARDÁPIO DE JOGOS CO-OP | SEXTAS EM CASA</title>
+  
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:title" content="CARDÁPIO DE JOGOS CO-OP">
+  <meta property="og:description" content="Catálogo de jogos co-op local para as noites de sexta em casa.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="container">
+      <div class="header-top">
+        <div class="header-top-bar">
+          <div class="restaurant-meta">
+            <span class="badge-menu">CARDÁPIO DA CASA</span>
+            <span class="badge-humor">• SEM DELIVERY</span>
+          </div>
+
+          <!-- Navegação Principal: Cardápio, Wishlist e Como Funciona -->
+          <nav class="header-nav-actions" aria-label="Seções do cardápio">
+            <button id="menu-nav-btn" class="nav-tab-btn active" type="button" aria-pressed="true">
+              <span>CARDÁPIO</span>
+              <span id="menu-nav-count" class="nav-tab-count">(29)</span>
+            </button>
+
+            <button id="wishlist-nav-btn" class="nav-tab-btn" type="button" aria-pressed="false">
+              <span>WISHLIST</span>
+              <span id="wishlist-nav-count" class="nav-tab-count">(5)</span>
+            </button>
+
+            <button id="info-nav-btn" class="nav-tab-btn" type="button" aria-pressed="false">
+              <span>COMO FUNCIONA</span>
+            </button>
+          </nav>
+        </div>
+        
+        <h1 id="page-title" class="main-title">CARDÁPIO DE JOGOS</h1>
+        
+        <p id="page-subtitle" class="subtitle">
+          Catálogo de jogos cooperativos presenciais para as sextas em casa (2 a 4 controles no mesmo PC). Filtre pelo número de pessoas, veja os detalhes e copie a sugestão para mandar no grupo. Regras da casa em "Como funciona".
+        </p>
+
+        <!-- Registro de Disponibilidade + Local -->
+        <div id="friday-status-card" class="friday-status-card available">
+          <div class="status-main-row">
+            <div class="status-left">
+              <span class="status-dot"></span>
+              <div>
+                <div id="friday-status-title" class="status-title">DISPONÍVEL NESTA SEXTA</div>
+                <div id="friday-status-desc" class="status-desc">A partir das 18:00</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Local e Instrução de Acesso -->
+          <div class="status-address-row">
+            <svg class="geo-icon address-icon" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <polygon points="7,1 13,7 7,13 1,7" stroke="currentColor" stroke-width="1.4"/>
+              <rect x="6" y="6" width="2" height="2" fill="currentColor"/>
+            </svg>
+            <div class="address-text">
+              <span id="friday-address" class="address-street">Em casa — endereço na descrição do grupo</span>
+              <span class="address-sep">•</span>
+              <span id="friday-instruction" class="address-note">Bairro fechado à noite, entrar pela portaria.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTROLES FIXOS: BUSCA E FILTROS -->
+  <section id="controls-bar" class="controls-bar">
+    <div class="container">
+      <div class="controls-wrapper">
+        <input 
+          type="text" 
+          id="search-input" 
+          class="search-input" 
+          placeholder="BUSCAR JOGO OU GÊNERO..."
+          autocomplete="off"
+        />
+
+        <div class="filters-row">
+          <nav id="filters-list" class="filters-list" aria-label="Filtros de jogadores">
+            <button class="filter-btn active" data-filter="all" type="button">
+              TODOS <span class="filter-count" id="count-all">(29)</span>
+            </button>
+            <button class="filter-btn" data-filter="2p" type="button">
+              2 JOGADORES <span class="filter-count" id="count-2p">(15)</span>
+            </button>
+            <button class="filter-btn" data-filter="4p" type="button">
+              4 JOGADORES <span class="filter-count" id="count-4p">(13)</span>
+            </button>
+          </nav>
+
+          <!-- Indicador de modo Wishlist (exibido apenas quando na Wishlist) -->
+          <div id="wishlist-mode-bar" class="wishlist-mode-bar" hidden>
+            <span class="wishlist-mode-label">LISTA DE DESEJOS — JOGOS AINDA NÃO ADQUIRIDOS</span>
+            <button id="back-to-menu-btn" class="back-menu-btn" type="button">← VOLTAR AO CARDÁPIO</button>
+          </div>
+
+          <div id="status-counter" class="status-counter">
+            29 DE 29 JOGOS
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRID DE CARTÕES -->
+  <main class="container">
+    <div id="games-grid" class="games-grid">
+      <!-- Inserido dinamicamente via assets/js/app.js -->
+    </div>
+
+    <!-- ABA DEDICADA: COMO FUNCIONA -->
+    <section id="info-section" class="info-section" hidden>
+      <div class="info-grid">
+        <article class="info-card">
+          <div class="info-card-label">01 // A IDEIA</div>
+          <h2 class="info-card-title">CO-OP LOCAL SEM BUROCRACIA</h2>
+          <ul class="info-list">
+            <li>Jogos cooperativos presenciais em casa, tudo rodando no mesmo PC. Só conectar o controle.</li>
+            <li>Não é um grupo para convites formais nem para tentar alinhar a agenda de todo mundo. Se uma pessoa quiser vir jogar, já vale.</li>
+            <li>A maioria dos jogos comporta de 2 a 4 pessoas. Se passar de 4 (pouco provável), quem sobrar assiste e acompanha a resenha.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <div class="info-card-label">02 // QUANDO ACONTECE</div>
+          <h2 class="info-card-title">SEXTAS A PARTIR DAS 18H</h2>
+          <ul class="info-list">
+            <li>Disponibilidade padrão todas as sextas-feiras à noite, salvo aviso prévio.</li>
+            <li>O status de cada semana fica indicado no topo da página antes do cardápio.</li>
+            <li>Finais de semana também podem rolar, mas nesse caso precisa combinar antes.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <div class="info-card-label">03 // LOGÍSTICA DA CASA</div>
+          <h2 class="info-card-title">ACESSO, AVISOS E ALERGIA</h2>
+          <ul class="info-list">
+            <li><strong>Local:</strong> em casa — o endereço fica na descrição do grupo do WhatsApp. Bairro fechado à noite, entrar pela portaria.</li>
+            <li><strong>Chegada:</strong> não há campainha; mande mensagem no celular quando estiver na porta.</li>
+            <li><strong>Aviso prévio:</strong> não é obrigatório avisar para aparecer, mas é recomendável. Para dormir aqui, avise antes.</li>
+            <li><strong>Alérgicos:</strong> há gato na casa.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <div class="info-card-label">04 // COMO USAR O CARDÁPIO</div>
+          <h2 class="info-card-title">ESCOLHA, COPIE E MANDE NO GRUPO</h2>
+          <ul class="info-list">
+            <li>Use a busca ou os filtros (<strong>2 JOGADORES</strong>, <strong>4 JOGADORES</strong>) para filtrar pelo tamanho do grupo.</li>
+            <li>Cada cartão mostra capturas de tela, complexidade, duração média e controles necessários.</li>
+            <li>Clique em <strong>Copiar sugestão</strong> para gerar o texto formatado e colar no grupo do WhatsApp.</li>
+            <li><strong>Família Steam:</strong> se você tiver um jogo co-op local fora da lista e quiser jogar, dá para compartilhar via Família Steam. O catálogo cresce em promoção, não por dinheiro infinito.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="info-footer-actions">
+        <button id="info-back-to-menu-btn" class="back-menu-btn" type="button">← VOLTAR AO CARDÁPIO</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-text">
+          Cardápio de Jogos Co-op Local • 4 Controles.
+        </p>
+        <p class="footer-rules">
+          SEM DELIVERY.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="status-sexta.js"></script>
+  <script src="assets/js/games-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

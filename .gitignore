@@ -1,0 +1,7 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Obsidian local workspace (mantém notas e configs globais, ignora estado de abas locais se houver)
+.obsidian/workspace*
+.obsidian/cache*
