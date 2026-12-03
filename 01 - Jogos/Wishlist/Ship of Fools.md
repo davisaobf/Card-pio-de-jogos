@@ -12,7 +12,8 @@ genero:
 plataforma:
   - PC
 complexidade: moderado
-tempo_sessao: ~35 MIN / RUN
+estrutura_sessao: runs-roguelite
+tempo_sessao: "30–45 min / viagem"
 precisa_controle: true
 qtd_controles: 2
 status: wishlist

@@ -7,8 +7,9 @@ modo_coop:
   - couch
 genero: []
 plataforma: []
-complexidade: baixa
-tempo_sessao: 20min
+complexidade: tranquilo
+estrutura_sessao: partida-avulsa
+tempo_sessao: 20–30 min / partida
 precisa_controle: true
 qtd_controles: 2
 status: instalado
@@ -23,7 +24,8 @@ tags:
 ## Ficha Rápida
 - **Jogadores:** {{jogadores_min}} a {{jogadores_max}}
 - **Complexidade:** {{complexidade}}
-- **Controles:** {{qtd_controles}} controles
+- **Estrutura de Sessão:** {{estrutura_sessao}}
+- **Duração:** {{tempo_sessao}}
 
 ## Explicação aos Convidados (Elevator Pitch)
 - Resumo em 2 frases de como joga.

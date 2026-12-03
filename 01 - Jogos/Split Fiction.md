@@ -12,7 +12,8 @@ genero:
 plataforma:
   - PC
 complexidade: moderado
-tempo_sessao: 60min
+estrutura_sessao: campanha-curta
+tempo_sessao: "45–60 min / capítulo"
 precisa_controle: true
 qtd_controles: 2
 status: instalado
@@ -27,7 +28,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 2 a 2 jogadores
-- **Complexidade:** media
+- **Complexidade:** MODERADO
 - **Controles necessários:** 2
 
 ## Sinopse

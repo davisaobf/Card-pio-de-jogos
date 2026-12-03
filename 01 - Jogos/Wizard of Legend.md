@@ -11,8 +11,9 @@ genero:
   - dungeon-crawler
 plataforma:
   - PC
-complexidade: desafiador
-tempo_sessao: ~30 MIN / RUN
+complexidade: dificil
+estrutura_sessao: runs-roguelite
+tempo_sessao: "25–40 min / run"
 precisa_controle: true
 qtd_controles: 2
 status: instalado
@@ -27,7 +28,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 2 jogadores
-- **Complexidade:** desafiador
+- **Complexidade:** DIFÍCIL
 - **Controles necessários:** 2
 
 ## Sinopse

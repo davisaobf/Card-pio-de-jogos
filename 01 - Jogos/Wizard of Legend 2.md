@@ -12,7 +12,8 @@ genero:
 plataforma:
   - PC
 complexidade: moderado
-tempo_sessao: ~30 MIN / RUN
+estrutura_sessao: runs-roguelite
+tempo_sessao: "25–40 min / run"
 precisa_controle: true
 qtd_controles: 4
 status: instalado
@@ -27,7 +28,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 4 jogadores
-- **Complexidade:** moderado
+- **Complexidade:** MODERADO
 - **Controles necessários:** 4
 
 ## Sinopse

@@ -12,7 +12,8 @@ genero:
 plataforma:
   - PC
 complexidade: moderado
-tempo_sessao: 30min
+estrutura_sessao: partida-avulsa
+tempo_sessao: "30–45 min / partida"
 precisa_controle: true
 qtd_controles: 4
 status: instalado
@@ -27,7 +28,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 4 jogadores
-- **Complexidade:** media
+- **Complexidade:** MODERADO
 - **Controles necessários:** 4
 
 ## Sinopse

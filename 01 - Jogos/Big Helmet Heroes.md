@@ -10,8 +10,9 @@ genero:
   - acao
 plataforma:
   - PC
-complexidade: facil
-tempo_sessao: 20min
+complexidade: tranquilo
+estrutura_sessao: campanha-curta
+tempo_sessao: "25–40 min / 1 a 2 fases"
 precisa_controle: true
 qtd_controles: 2
 status: instalado
@@ -26,7 +27,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 2 jogadores
-- **Complexidade:** baixa
+- **Complexidade:** TRANQUILO
 - **Controles necessários:** 2
 
 ## Sinopse

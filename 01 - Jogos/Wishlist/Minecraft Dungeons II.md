@@ -11,8 +11,9 @@ genero:
   - rpg
 plataforma:
   - PC
-complexidade: facil
-tempo_sessao: ~30 MIN / MISSÃO
+complexidade: tranquilo
+estrutura_sessao: campanha-curta
+tempo_sessao: "25–35 min / missão"
 precisa_controle: true
 qtd_controles: 4
 status: wishlist
@@ -27,7 +28,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 4 jogadores
-- **Complexidade:** facil
+- **Complexidade:** TRANQUILO
 - **Controles necessários:** 4
 - **Status:** Wishlist
 

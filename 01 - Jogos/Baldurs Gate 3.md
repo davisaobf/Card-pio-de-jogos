@@ -11,8 +11,9 @@ genero:
   - tatico-em-turnos
 plataforma:
   - PC
-complexidade: desafiador
-tempo_sessao: 120min
+complexidade: dificil
+estrutura_sessao: campanha-longa
+tempo_sessao: "1h30–2h+ / sessão de história e combate"
 precisa_controle: true
 qtd_controles: 2
 status: instalado
@@ -27,7 +28,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 2 jogadores
-- **Complexidade:** alta
+- **Complexidade:** DIFÍCIL
 - **Controles necessários:** 2
 
 ## Sinopse

@@ -12,8 +12,9 @@ genero:
   - survivors-like
 plataforma:
   - PC
-complexidade: facil
-tempo_sessao: ~25 MIN / RUN
+complexidade: moderado
+estrutura_sessao: runs-roguelite
+tempo_sessao: "20–30 min / missão"
 precisa_controle: true
 qtd_controles: 4
 status: testar
@@ -29,7 +30,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 4 jogadores
-- **Complexidade:** facil
+- **Complexidade:** MODERADO
 - **Controles necessários:** 4
 - **Observação:** Suporte nativo apenas para coop online na Steam. Coop local depende de mod da comunidade (BepInEx).
 

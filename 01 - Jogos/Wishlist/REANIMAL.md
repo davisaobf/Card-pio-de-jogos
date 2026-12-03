@@ -12,7 +12,8 @@ genero:
 plataforma:
   - PC
 complexidade: moderado
-tempo_sessao: ~60 MIN / SESSÃO
+estrutura_sessao: campanha-curta
+tempo_sessao: "40–60 min / capítulo"
 precisa_controle: true
 qtd_controles: 2
 status: wishlist

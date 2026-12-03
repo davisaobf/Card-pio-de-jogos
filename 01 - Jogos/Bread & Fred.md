@@ -10,8 +10,9 @@ genero:
   - precisao
 plataforma:
   - PC
-complexidade: desafiador
-tempo_sessao: 30min
+complexidade: implacavel
+estrutura_sessao: campanha-curta
+tempo_sessao: "30–60 min / sessão de escalada"
 precisa_controle: true
 qtd_controles: 2
 status: instalado
@@ -26,7 +27,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 2 jogadores
-- **Complexidade:** media
+- **Complexidade:** IMPLACÁVEL
 - **Controles necessários:** 2
 
 ## Sinopse

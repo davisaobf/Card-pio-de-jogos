@@ -10,22 +10,29 @@ tags:
 - `#coop/local`: Jogo cooperativo local.
 - `#coop/versus`: Party game ou versus local.
 - `#jogadores/2`, `#jogadores/3`, `#jogadores/4`, `#jogadores/8`: Capacidade suportada.
-- `#complexidade/baixa`: Regras explicadas em até 2 minutos (ideal para novatos).
-- `#complexidade/media`: Exige familiaridade prévia com videogames.
-- `#complexidade/alta`: Regras complexas, campanhas longas ou alta exigência mecânica.
+- `#complexidade/casual`: Qualquer pessoa consegue jogar, baixa punição por erros.
+- `#complexidade/tranquilo`: Regras simples, poucos minutos para aprender, há margem para erros.
+- `#complexidade/moderado`: Precisa de um pouco de familiaridade com controles e atenção aos padrões, pune descuidos leves.
+- `#complexidade/dificil`: Exige reflexos rápidos, boa leitura de jogo e pouca margem de erros.
+- `#complexidade/implacavel`: Exige paciência e pune severamente cada erro.
+- `#sessao/partida-avulsa`: Não tem história contínua, cada sessão é única e independente.
+- `#sessao/runs-roguelite`: Tentativas do zero até completar ou morrer, com melhorias progressivas entre partidas.
+- `#sessao/campanha-curta`: Começo, meio e fim definidos; dá para fechar em poucos encontros.
+- `#sessao/campanha-longa`: Exige várias sessões; recomendado assumir compromisso até o final.
 - `#status/instalado`: Pronto para rodar.
 - `#status/testar`: Instalado, pendente teste de controles ou mapeamento.
-- `#status/pendente`: Precisa baixar ou comprar.
+- `#status/wishlist`: Na lista de desejos.
 
 ## Propriedades (Frontmatter)
 - `tipo`: `jogo` | `sessao` | `setup` | `meta`
 - `jogadores_min`: Número inteiro
 - `jogadores_max`: Número inteiro
 - `modo_coop`: Lista (`couch`, `tela dividida`, `campanha`, `versus-party`)
-- `genero`: Lista de gêneros
+- `genero`: Lista de gêneros (sabores)
 - `plataforma`: Lista de plataformas
-- `complexidade`: `baixa` | `media` | `alta`
-- `tempo_sessao`: Duração estimada por partida/rodada (ex: `15min`, `30min`)
+- `complexidade`: `casual` | `tranquilo` | `moderado` | `dificil` | `implacavel`
+- `estrutura_sessao`: `partida-avulsa` | `runs-roguelite` | `campanha-curta` | `campanha-longa`
+- `tempo_sessao`: Duração estimada por partida/run/sessão (ex: `30–45 min / run`)
 - `precisa_controle`: `true` | `false`
 - `qtd_controles`: Número mínimo de controles necessários
-- `status`: `instalado` | `testar` | `pendente`
+- `status`: `instalado` | `testar` | `wishlist`

@@ -10,8 +10,9 @@ genero:
   - puzzle
 plataforma:
   - PC
-complexidade: facil
-tempo_sessao: 45min
+complexidade: tranquilo
+estrutura_sessao: campanha-curta
+tempo_sessao: "30–40 min / capítulo"
 precisa_controle: true
 qtd_controles: 2
 status: instalado
@@ -26,7 +27,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 2 jogadores
-- **Complexidade:** baixa
+- **Complexidade:** TRANQUILO
 - **Controles necessários:** 2
 
 ## Sinopse

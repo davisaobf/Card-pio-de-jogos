@@ -12,7 +12,8 @@ genero:
 plataforma:
   - PC
 complexidade: moderado
-tempo_sessao: ~30 MIN / MASMORRA
+estrutura_sessao: campanha-curta
+tempo_sessao: "25–35 min / masmorra"
 precisa_controle: true
 qtd_controles: 3
 status: instalado
@@ -27,7 +28,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 3 jogadores
-- **Complexidade:** moderado
+- **Complexidade:** MODERADO
 - **Controles necessários:** 3
 
 ## Sinopse

@@ -11,8 +11,9 @@ genero:
   - plataforma
 plataforma:
   - PC
-complexidade: dificil
-tempo_sessao: ~15 MIN / TENTATIVA
+complexidade: implacavel
+estrutura_sessao: campanha-curta
+tempo_sessao: "15–30 min / 1 a 2 chefes"
 precisa_controle: true
 qtd_controles: 2
 status: wishlist
@@ -26,7 +27,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 2 jogadores
-- **Complexidade:** DIFÍCIL
+- **Complexidade:** IMPLACÁVEL
 - **Controles necessários:** 2
 - **Status:** Wishlist (Pretendo adquirir)
 

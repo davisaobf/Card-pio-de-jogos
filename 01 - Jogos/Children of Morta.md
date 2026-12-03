@@ -12,7 +12,8 @@ genero:
 plataforma:
   - PC
 complexidade: moderado
-tempo_sessao: 40min
+estrutura_sessao: runs-roguelite
+tempo_sessao: "25–40 min / masmorra"
 precisa_controle: true
 qtd_controles: 2
 status: instalado
@@ -27,7 +28,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 2 jogadores
-- **Complexidade:** media
+- **Complexidade:** MODERADO
 - **Controles necessários:** 2
 
 ## Sinopse

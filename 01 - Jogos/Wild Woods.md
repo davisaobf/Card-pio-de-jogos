@@ -11,8 +11,9 @@ genero:
   - sobrevivencia
 plataforma:
   - PC
-complexidade: facil
-tempo_sessao: 20min
+complexidade: moderado
+estrutura_sessao: runs-roguelite
+tempo_sessao: "30–45 min / jornada"
 precisa_controle: true
 qtd_controles: 4
 status: instalado
@@ -27,7 +28,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 4 jogadores
-- **Complexidade:** baixa
+- **Complexidade:** MODERADO
 - **Controles necessários:** 4
 
 ## Sinopse

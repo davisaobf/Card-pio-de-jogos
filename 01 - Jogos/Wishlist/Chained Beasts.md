@@ -11,8 +11,9 @@ genero:
   - arena
 plataforma:
   - PC
-complexidade: moderado
-tempo_sessao: ~25 MIN / ARENA
+complexidade: dificil
+estrutura_sessao: runs-roguelite
+tempo_sessao: "20–35 min / run"
 precisa_controle: true
 qtd_controles: 4
 status: wishlist
@@ -26,7 +27,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 4 jogadores
-- **Complexidade:** MODERADO
+- **Complexidade:** DIFÍCIL
 - **Controles necessários:** 4
 - **Status:** Wishlist (Pretendo adquirir)
 

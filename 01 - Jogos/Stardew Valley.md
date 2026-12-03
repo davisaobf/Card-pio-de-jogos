@@ -12,8 +12,9 @@ genero:
   - fazenda
 plataforma:
   - PC
-complexidade: facil
-tempo_sessao: 60min
+complexidade: casual
+estrutura_sessao: campanha-longa
+tempo_sessao: "30–45 min / 2 a 3 dias no jogo"
 precisa_controle: true
 qtd_controles: 4
 status: instalado
@@ -28,7 +29,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 4 jogadores
-- **Complexidade:** baixa
+- **Complexidade:** CASUAL
 - **Controles necessários:** 4
 
 ## Sinopse

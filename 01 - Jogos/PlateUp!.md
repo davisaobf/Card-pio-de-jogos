@@ -11,8 +11,9 @@ genero:
   - roguelite
 plataforma:
   - PC
-complexidade: desafiador
-tempo_sessao: 30min
+complexidade: dificil
+estrutura_sessao: runs-roguelite
+tempo_sessao: "30–45 min / run de restaurante"
 precisa_controle: true
 qtd_controles: 4
 status: instalado
@@ -27,7 +28,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 4 jogadores
-- **Complexidade:** media
+- **Complexidade:** DIFÍCIL
 - **Controles necessários:** 4
 
 ## Sinopse

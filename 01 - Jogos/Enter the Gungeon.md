@@ -11,8 +11,9 @@ genero:
   - acao
 plataforma:
   - PC
-complexidade: dificil
-tempo_sessao: 40min
+complexidade: implacavel
+estrutura_sessao: runs-roguelite
+tempo_sessao: "30–50 min / run"
 precisa_controle: true
 qtd_controles: 2
 status: instalado
@@ -27,7 +28,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 2 jogadores
-- **Complexidade:** alta
+- **Complexidade:** IMPLACÁVEL
 - **Controles necessários:** 2
 
 ## Sinopse

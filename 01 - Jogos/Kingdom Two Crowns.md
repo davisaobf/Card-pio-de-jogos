@@ -11,8 +11,9 @@ genero:
   - microgestao
 plataforma:
   - PC
-complexidade: facil
-tempo_sessao: 45min
+complexidade: moderado
+estrutura_sessao: campanha-longa
+tempo_sessao: "40–60 min / ciclo de ilha"
 precisa_controle: true
 qtd_controles: 2
 status: instalado
@@ -27,7 +28,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 2 jogadores
-- **Complexidade:** baixa
+- **Complexidade:** MODERADO
 - **Controles necessários:** 2
 
 ## Sinopse

@@ -10,8 +10,9 @@ genero:
   - arcade
 plataforma:
   - PC
-complexidade: dificil
-tempo_sessao: 15min
+complexidade: implacavel
+estrutura_sessao: partida-avulsa
+tempo_sessao: "10–20 min / série melhor de 3 ou 5"
 precisa_controle: true
 qtd_controles: 2
 status: instalado
@@ -26,7 +27,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 2 jogadores
-- **Complexidade:** alta
+- **Complexidade:** IMPLACÁVEL
 - **Controles necessários:** 2
 
 ## Sinopse

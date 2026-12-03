@@ -10,8 +10,9 @@ genero:
   - party
 plataforma:
   - PC
-complexidade: facil
-tempo_sessao: 15min
+complexidade: tranquilo
+estrutura_sessao: partida-avulsa
+tempo_sessao: "15–20 min / mapa"
 precisa_controle: true
 qtd_controles: 4
 status: instalado
@@ -26,7 +27,7 @@ tags:
 
 ## Resumo Factual
 - **Capacidade:** 1 a 4 jogadores
-- **Complexidade:** baixa
+- **Complexidade:** TRANQUILO
 - **Controles necessários:** 4
 
 ## Sinopse
