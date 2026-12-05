@@ -25,12 +25,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const wishlistNavBtn = document.getElementById("wishlist-nav-btn");
   const wishlistNavCount = document.getElementById("wishlist-nav-count");
   const infoNavBtn = document.getElementById("info-nav-btn");
-  const siteMenuBtn = document.getElementById("site-menu-btn");
-  const siteMenuPanel = document.getElementById("site-menu-panel");
-  const menuResetFiltersBtn = document.getElementById("menu-reset-filters-btn");
   const wishlistModeBar = document.getElementById("wishlist-mode-bar");
   const backToMenuBtn = document.getElementById("back-to-menu-btn");
   const infoBackToMenuBtn = document.getElementById("info-back-to-menu-btn");
+  const backToTopBtn = document.getElementById("back-to-top-btn");
   const pageTitle = document.getElementById("page-title");
   const pageSubtitle = document.getElementById("page-subtitle");
 
@@ -59,7 +57,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const SUBTITLES = {
     menu: "Noite de jogos na minha casa de sexta-feira à noite. Acesse o cardápio e faça seu pedido.",
     wishlist: "Jogos que ainda não estão na biblioteca. Escolha um e peça delivery no grupo.",
-    info: "Formato, horários, casa, uso do site, complexidade e estrutura de sessão."
+    info: "Formato, horários, casa, uso do site, dificuldade e estrutura de sessão."
   };
 
   const PAGE_HEADINGS = {
@@ -652,41 +650,19 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  // 3. MENU DROPDOWN E VISUALIZAÇÃO
-  function setSiteMenuOpen(open) {
-    if (!siteMenuBtn || !siteMenuPanel) return;
-    siteMenuPanel.hidden = !open;
-    siteMenuBtn.setAttribute("aria-expanded", String(open));
+  // 3. VOLTAR AO TOPO E VISUALIZAÇÃO
+  function updateBackToTopVisibility() {
+    if (!backToTopBtn) return;
+    backToTopBtn.hidden = window.scrollY < 360;
   }
 
-  if (siteMenuBtn && siteMenuPanel) {
-    siteMenuBtn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      setSiteMenuOpen(siteMenuPanel.hidden);
+  if (backToTopBtn) {
+    window.addEventListener("scroll", updateBackToTopVisibility, { passive: true });
+    backToTopBtn.addEventListener("click", () => {
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
     });
-
-    siteMenuPanel.querySelectorAll("[data-nav]").forEach(item => {
-      item.addEventListener("click", () => {
-        const target = item.dataset.nav;
-        setSiteMenuOpen(false);
-        if (target) setViewMode(target);
-      });
-    });
-
-    if (menuResetFiltersBtn) {
-      menuResetFiltersBtn.addEventListener("click", () => {
-        setSiteMenuOpen(false);
-        if (viewMode === "info") setViewMode("menu");
-        resetAllFilters();
-        announce("Filtros e busca limpos.");
-      });
-    }
-
-    document.addEventListener("click", (e) => {
-      if (!siteMenuPanel.hidden && !siteMenuPanel.contains(e.target) && !siteMenuBtn.contains(e.target)) {
-        setSiteMenuOpen(false);
-      }
-    });
+    updateBackToTopVisibility();
   }
 
   function applyGridView(nextView, { persist = true, announceChange = false } = {}) {
@@ -952,7 +928,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (searchQuery) parts.push(`busca "${escapeHTML(searchQuery)}"`);
     if (currentFilter !== "all") parts.push(`filtro ${FILTER_LABELS[currentFilter]}`);
     if (currentFlavor !== "all") parts.push(`sabor ${escapeHTML(formatGenreLabel(currentFlavor))}`);
-    if (currentComplexity !== "all") parts.push(`complexidade ${COMPLEXITY_LABELS[currentComplexity]}`);
+    if (currentComplexity !== "all") parts.push(`dificuldade ${COMPLEXITY_LABELS[currentComplexity]}`);
     if (currentSession !== "all") parts.push(`sessão ${SESSION_LABELS[currentSession]}`);
 
     if (parts.length === 0) {
@@ -1227,7 +1203,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 9. COPIAR PEDIDO PARA WHATSAPP
+  // 9. PEDIDO PARA WHATSAPP (COPIAR + ABRIR WHATSAPP)
+  const SITE_URL = "https://davisaobf.github.io/Card-pio-de-jogos/";
+
   function setupCopyButtons() {
     document.querySelectorAll(".copy-btn").forEach(btn => {
       btn.addEventListener("click", () => {
@@ -1240,32 +1218,35 @@ document.addEventListener("DOMContentLoaded", () => {
         const playersLabel = (game.min === game.max)
           ? `${game.max} jogadores`
           : `${game.min}–${game.max} jogadores`;
-        const compLabel = COMPLEXITY_LABELS[canonicalComplexity(game.complexity)] || game.complexity;
-        const sessLabel = SESSION_LABELS[canonicalSession(game.sessao)] || game.sessao || "";
 
-        const prefix = isWishlist ? "Pedido de delivery (Wishlist)" : "Pedido para sexta";
-        const metaLine = [playersLabel, compLabel, sessLabel, game.tempo].filter(Boolean).join(" | ");
-        const textToCopy = `${prefix}: *${game.title}*\n${metaLine}\n${game.synopsis}`;
+        const introLine = isWishlist
+          ? `Olá garçom, gostaria de pedir delivery de *${game.title}* (${playersLabel}).`
+          : `Olá garçom, gostaria de pedir *${game.title}* (${playersLabel}).`;
+        const steamLine = game.id ? `Mais informações: https://store.steampowered.com/app/${game.id}` : "";
+        const menuLine = `Cardápio: ${isWishlist ? `${SITE_URL}#wishlist` : SITE_URL}`;
+
+        const textToCopy = [introLine, steamLine, menuLine].filter(Boolean).join("\n");
+        const waUrl = `https://wa.me/?text=${encodeURIComponent(textToCopy)}`;
 
         function showFeedback(ok) {
           if (btn._copyTimer) clearTimeout(btn._copyTimer);
           btn.classList.remove("copied", "copy-error");
 
           if (ok) {
-            btn.innerHTML = `<span>Copiado para o WhatsApp</span>`;
+            btn.innerHTML = `<span>Copiado · abrindo WhatsApp</span>`;
             btn.classList.add("copied");
-            announce(`Pedido de ${game.title} copiado para o WhatsApp.`);
+            announce(`Pedido de ${game.title} copiado e abrindo no WhatsApp.`);
           } else {
-            btn.innerHTML = `<span>Falha ao copiar</span>`;
-            btn.classList.add("copy-error");
-            announce("Não foi possível copiar automaticamente. Tente novamente.");
+            btn.innerHTML = `<span>Abrindo WhatsApp...</span>`;
+            btn.classList.add("copied");
+            announce(`Abrindo pedido de ${game.title} no WhatsApp.`);
           }
 
           btn._copyTimer = setTimeout(() => {
             btn.innerHTML = `<span>${escapeHTML(defaultLabel)}</span>`;
             btn.classList.remove("copied", "copy-error");
             btn._copyTimer = null;
-          }, 1800);
+          }, 2200);
         }
 
         function fallbackCopy() {
@@ -1292,6 +1273,8 @@ document.addEventListener("DOMContentLoaded", () => {
         } else {
           fallbackCopy();
         }
+
+        window.open(waUrl, "_blank", "noopener,noreferrer");
       });
     });
   }
@@ -1394,12 +1377,6 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         }
       }
-      return;
-    }
-
-    if (e.key === "Escape" && siteMenuPanel && !siteMenuPanel.hidden) {
-      setSiteMenuOpen(false);
-      if (siteMenuBtn) siteMenuBtn.focus();
       return;
     }
 
