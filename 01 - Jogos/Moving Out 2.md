@@ -1,35 +1,38 @@
 ---
 tipo: jogo
-titulo: "DUNECRAWL"
+titulo: "Moving Out 2"
 jogadores_min: 1
 jogadores_max: 4
 modo_coop:
-  - co-op local
+  - couch
 genero:
-  - ação
-  - aventura
-  - rpg
+  - party
+  - simulacao
+  - acao
 plataforma:
   - PC
 complexidade: tranquilo
 estrutura_sessao: campanha-curta
-tempo_sessao: "30–45 min / expedição"
+tempo_sessao: "15–25 min / 2 a 3 casas"
 precisa_controle: true
 qtd_controles: 4
-status: wishlist
+status: instalado
+avaliacao_grupo: 0
 tags:
   - jogo
   - coop/local
-  - status/wishlist
+  - jogadores/4
 ---
 
-# DUNECRAWL
+# Moving Out 2
 
 ## Resumo Factual
 - **Capacidade:** 1 a 4 jogadores
 - **Complexidade:** TRANQUILO
 - **Controles necessários:** 4
-- **Status:** Wishlist (Pretendo adquirir)
 
 ## Sinopse
-Aventura de ação em mundo aberto para até 4 jogadores locais, pilotando um crustáceo gigante equipado com canhões por mares de areia.
+Simulador caótico de mudanças para até 4 jogadores, carregando móveis por cenários com obstáculos físicos e dimensões paralelas.
+
+## Histórico de Sessões
+- 

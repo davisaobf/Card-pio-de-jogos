@@ -735,5 +735,83 @@
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1263070/ss_0ab176c224d282d7a0c93d53293a7daf09d87a0f.1920x1080.jpg?t=1728949308"
     ],
     "sessao": "Campanha curta"
+  },
+  {
+    "id": 3808690,
+    "title": "PATHOGENIC",
+    "min": 1,
+    "max": 2,
+    "complexity": "DIFÍCIL",
+    "tempo": "25–40 min / run",
+    "controles": 2,
+    "coop": "CO-OP LOCAL",
+    "genero": [
+      "ROGUELIKE",
+      "TIRO",
+      "AÇÃO"
+    ],
+    "synopsis": "Roguelike shooter em escala microscópica onde jogadores evoluem um patógeno coletando organelas para enfrentar o sistema imunológico.",
+    "header": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3808690/61607b65d95681ef02bae9bf79099bc6fe511b56/header_2x.jpg?t=1796224221",
+    "capsule": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3808690/library_600x900_2x.jpg",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3808690/61607b65d95681ef02bae9bf79099bc6fe511b56/header_2x.jpg?t=1796224221",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/eb7dd0466ace51651a1109b0dbc732ba89605dbd/ss_eb7dd0466ace51651a1109b0dbc732ba89605dbd.1920x1080.jpg?t=1796224221",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/1d223970bc11e89ca996145bfc7bf7e13ad13979/ss_1d223970bc11e89ca996145bfc7bf7e13ad13979.1920x1080.jpg?t=1796224221",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/2dc04d8db2341e6ec308e8949447e1129760b197/ss_2dc04d8db2341e6ec308e8949447e1129760b197.1920x1080.jpg?t=1796224221",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/1f273a5a256b7ccc346e79d368e3ef180736e448/ss_1f273a5a256b7ccc346e79d368e3ef180736e448.1920x1080.jpg?t=1796224221"
+    ],
+    "sessao": "Runs / Roguelite"
+  },
+  {
+    "id": 1641700,
+    "title": "MOVING OUT 2",
+    "min": 1,
+    "max": 4,
+    "complexity": "TRANQUILO",
+    "tempo": "15–25 min / 2 a 3 casas",
+    "controles": 4,
+    "coop": "CO-OP LOCAL",
+    "genero": [
+      "PARTY",
+      "SIMULAÇÃO",
+      "AÇÃO"
+    ],
+    "synopsis": "Simulador caótico de mudanças para até 4 jogadores, carregando móveis por cenários com obstáculos físicos e dimensões paralelas.",
+    "header": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1641700/capsule_616x353.jpg?t=1780480295",
+    "capsule": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1641700/library_600x900_2x.jpg",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1641700/capsule_616x353.jpg?t=1780480295",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641700/ss_9f50fda0b273a54fb40372511f611c8e6697ffeb.1920x1080.jpg?t=1780480295",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641700/ss_beafb5e71fb116e7068606fddf6956525b7c6811.1920x1080.jpg?t=1780480295",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641700/ss_a7323ab055b912cc13428a4760155fd536655f2a.1920x1080.jpg?t=1780480295",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641700/ss_8a1f0d7bda777888e153c3ad7e43d411ceff420c.1920x1080.jpg?t=1780480295"
+    ],
+    "sessao": "Campanha curta"
+  },
+  {
+    "id": 1833200,
+    "title": "DUNECRAWL",
+    "min": 1,
+    "max": 4,
+    "complexity": "TRANQUILO",
+    "tempo": "30–45 min / expedição",
+    "controles": 4,
+    "coop": "CO-OP LOCAL",
+    "genero": [
+      "AÇÃO",
+      "AVENTURA",
+      "RPG"
+    ],
+    "synopsis": "Aventura de ação em mundo aberto para até 4 jogadores locais, pilotando um crustáceo gigante equipado com canhões por mares de areia.",
+    "header": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1833200/37965d2ff6a862f5a0eee0ca046a7b92e90bde9c/header_2x.jpg?t=1773941115",
+    "capsule": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1833200/library_600x900_2x.jpg",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1833200/37965d2ff6a862f5a0eee0ca046a7b92e90bde9c/header_2x.jpg?t=1773941115",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1833200/ss_843c8bacb8ccba8f8bc3d68bf119713a865c4cd7.1920x1080.jpg?t=1773941115",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1833200/ss_806c7dc0ea269f848229877b474e9fced5015373.1920x1080.jpg?t=1773941115",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1833200/ss_fa3812a3cffc994d3578884eaaa4ac73c49e8114.1920x1080.jpg?t=1773941115",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1833200/ss_669e9ff4a1aae498265c7be0d12216d89aa166e8.1920x1080.jpg?t=1773941115"
+    ],
+    "sessao": "Campanha curta"
   }
 ]
