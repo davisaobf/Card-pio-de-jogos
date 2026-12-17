@@ -813,5 +813,161 @@
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1833200/ss_669e9ff4a1aae498265c7be0d12216d89aa166e8.1920x1080.jpg?t=1773941115"
     ],
     "sessao": "Campanha curta"
+  },
+  {
+    "id": 1313140,
+    "title": "CULT OF THE LAMB",
+    "min": 1,
+    "max": 2,
+    "complexity": "MODERADO",
+    "tempo": "30–45 min / cruzada + base",
+    "controles": 2,
+    "coop": "CO-OP LOCAL",
+    "genero": [
+      "ROGUELIKE",
+      "AÇÃO",
+      "GESTÃO"
+    ],
+    "synopsis": "Combina combate roguelike em masmorras com gerenciamento de um culto em base própria. Jogável em dupla no modo cooperativo local.",
+    "header": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header_2x.jpg?t=1786554901",
+    "capsule": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1313140/library_600x900_2x.jpg",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header_2x.jpg?t=1786554901",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_3bda2c2e740660fcde8c42eafab4cb7574ab54e6.1920x1080.jpg?t=1786554901",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_805babf3c8dec217798c836daea48a63b47c192b.1920x1080.jpg?t=1786554901",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_b26625d6f64a739ed1ddf832a5d26b665ab0619f.1920x1080.jpg?t=1786554901",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_90f238e89ab4c4500d3baee273419bd23f8e5f84.1920x1080.jpg?t=1786554901"
+    ],
+    "sessao": "Runs / Roguelite"
+  },
+  {
+    "id": 2567870,
+    "title": "CHAINED TOGETHER",
+    "min": 1,
+    "max": 4,
+    "complexity": "DIFÍCIL",
+    "tempo": "30–60 min / sessão de escalada",
+    "controles": 4,
+    "coop": "CO-OP LOCAL (TELA DIVIDIDA)",
+    "genero": [
+      "PLATAFORMA",
+      "PRECISÃO",
+      "FÍSICA"
+    ],
+    "synopsis": "Jogadores acorrentados uns aos outros escalam plataformas 3D para escapar do inferno. Um erro de salto arrasta a equipe inteira para baixo.",
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/f93d3397e599dd7a340792fff98ef850d50d29ce/header_alt_assets_2.jpg?t=1797518903",
+    "capsule": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/2567870/library_600x900_2x.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/f93d3397e599dd7a340792fff98ef850d50d29ce/header_alt_assets_2.jpg?t=1797518903",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_b321a9c6a20052b905dba4255680b1cee1f21edc.1920x1080.jpg?t=1797518903",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_4a3cc896599f535905fda9aae0c964a5fcff4bb3.1920x1080.jpg?t=1797518903",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_4e06bbb5e1ab4cfe7d38d87bbe45af23f6a0e0c7.1920x1080.jpg?t=1797518903",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/ss_c251b216a011fdb93df75a648d9f264a8b1833c3.1920x1080.jpg?t=1797518903"
+    ],
+    "sessao": "Campanha curta"
+  },
+  {
+    "id": 1557740,
+    "title": "ROUNDS",
+    "min": 2,
+    "max": 2,
+    "complexity": "TRANQUILO",
+    "tempo": "5–10 min / série",
+    "controles": 2,
+    "coop": "VERSUS",
+    "genero": [
+      "TIRO",
+      "AÇÃO",
+      "ROGUELITE"
+    ],
+    "synopsis": "Duelo 1v1 de tiro 2D com física. Ao final de cada rodada, quem perde escolhe cartas de melhoria que acumulam efeitos e alteram o combate.",
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557740/header.jpg?t=1759328419",
+    "capsule": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1557740/library_600x900_2x.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557740/header.jpg?t=1759328419",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557740/ss_fa5f178546604b676b668e0eea22684473591027.1920x1080.jpg?t=1759328419",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557740/ss_a45fb5c56e1d445aa225f1f471f58375d145b121.1920x1080.jpg?t=1759328419",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557740/ss_b9621a0a4d3587d330d99f505e313a0683077231.1920x1080.jpg?t=1759328419",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1557740/ss_546d44400e6dbdfb33cf700559f31e4034c56ed8.1920x1080.jpg?t=1759328419"
+    ],
+    "sessao": "Partida avulsa"
+  },
+  {
+    "id": 3263320,
+    "title": "CARRY THE GLASS",
+    "min": 2,
+    "max": 2,
+    "complexity": "MODERADO",
+    "tempo": "20–40 min / sessão",
+    "controles": 2,
+    "coop": "CO-OP OBRIGATÓRIO (TELA DIVIDIDA)",
+    "genero": [
+      "PLATAFORMA",
+      "FÍSICA",
+      "SIMULAÇÃO"
+    ],
+    "synopsis": "Dois operários carregam uma placa de vidro frágil por circuitos de obstáculos elevados. Exige coordenação constante para evitar quebrar a carga.",
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3263320/e73515ea166913132353f23817c9709c24d691f4/header.jpg?t=1793815849",
+    "capsule": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/3263320/library_600x900_2x.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3263320/e73515ea166913132353f23817c9709c24d691f4/header.jpg?t=1793815849",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3263320/ss_463d115ced38c71a2e2f1e5eca2a0099ee78ccd3.1920x1080.jpg?t=1793815849",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3263320/6f1f47b133671d2e294b8044b00a564a2e6488f7/ss_6f1f47b133671d2e294b8044b00a564a2e6488f7.1920x1080.jpg?t=1793815849",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3263320/3de064b51f84d8eaf7a0ab8e6a4f3e091f9ddd7f/ss_3de064b51f84d8eaf7a0ab8e6a4f3e091f9ddd7f.1920x1080.jpg?t=1793815849",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3263320/33bf3c84af426b40aa824666ee1e2a9ba8db35c9/ss_33bf3c84af426b40aa824666ee1e2a9ba8db35c9.1920x1080.jpg?t=1793815849"
+    ],
+    "sessao": "Campanha curta"
+  },
+  {
+    "id": 312520,
+    "title": "RAIN WORLD",
+    "min": 1,
+    "max": 4,
+    "complexity": "IMPLACÁVEL",
+    "tempo": "20–40 min / ciclos ou arena",
+    "controles": 4,
+    "coop": "CO-OP LOCAL / VERSUS",
+    "genero": [
+      "PLATAFORMA",
+      "AVENTURA",
+      "AÇÃO"
+    ],
+    "synopsis": "Plataforma de sobrevivência em um ecossistema hostil e impiedoso. Inclui modo Arena local para até 4 jogadores e campanha cooperativa via Jolly Co-op (DLC Downpour).",
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312520/dc5bd100e86dbdb088e7ff17cdb601e7eb2e00bc/header.jpg?t=1793911550",
+    "capsule": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/312520/library_600x900_2x.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312520/dc5bd100e86dbdb088e7ff17cdb601e7eb2e00bc/header.jpg?t=1793911550",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312520/ss_cbd4e647d6b3bb3b311cb68fdf0cd8835d5919d7.1920x1080.jpg?t=1793911550",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312520/ss_628274c84b196e270733f540139062f2787c4423.1920x1080.jpg?t=1793911550",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312520/ss_d551eee41e60ba8f5f2005b3de41c5f2c27cb444.1920x1080.jpg?t=1793911550",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312520/ss_5c8c0413e98f3521e3df370d4ad7018b771ce353.1920x1080.jpg?t=1793911550"
+    ],
+    "sessao": "Campanha longa"
+  },
+  {
+    "id": 1669000,
+    "title": "AGE OF WONDERS 4",
+    "min": 1,
+    "max": 8,
+    "complexity": "DIFÍCIL",
+    "tempo": "1h30–2h+ / sessão de campanha",
+    "controles": 1,
+    "coop": "CO-OP / VERSUS LOCAL (HOTSEAT)",
+    "genero": [
+      "ESTRATÉGIA",
+      "RPG",
+      "TÁTICO EM TURNOS"
+    ],
+    "synopsis": "Estratégia 4X de fantasia com batalhas táticas por turnos e criação de facções. Jogável localmente no modo hotseat (turnos alternados no mesmo PC).",
+    "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669000/6117cd8a24c0af366d7c9cdb2fc1565c4a97d8cf/header.jpg?t=1794211708",
+    "capsule": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1669000/library_600x900_2x.jpg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669000/6117cd8a24c0af366d7c9cdb2fc1565c4a97d8cf/header.jpg?t=1794211708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669000/5fdcf024343a66fa879c17c6de096bdd79145aa5/ss_5fdcf024343a66fa879c17c6de096bdd79145aa5.1920x1080.jpg?t=1794211708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669000/169b45571e6c351e9e28af10e949522fa64e661a/ss_169b45571e6c351e9e28af10e949522fa64e661a.1920x1080.jpg?t=1794211708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669000/095080aa7557639425bb21567bab428d9c11bdf7/ss_095080aa7557639425bb21567bab428d9c11bdf7.1920x1080.jpg?t=1794211708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1669000/f132031b86990e307338e5276c400fef6ee39739/ss_f132031b86990e307338e5276c400fef6ee39739.1920x1080.jpg?t=1794211708"
+    ],
+    "sessao": "Campanha longa"
   }
 ]

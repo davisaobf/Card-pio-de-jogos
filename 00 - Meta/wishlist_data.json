@@ -189,33 +189,6 @@
     "sessao": "Campanha curta"
   },
   {
-    "id": 1313140,
-    "title": "CULT OF THE LAMB",
-    "min": 1,
-    "max": 2,
-    "complexity": "MODERADO",
-    "tempo": "30–45 min / cruzada + base",
-    "controles": 2,
-    "coop": "CO-OP LOCAL",
-    "genero": [
-      "ROGUELIKE",
-      "AÇÃO",
-      "GESTÃO"
-    ],
-    "synopsis": "Combina combate roguelike em masmorras com gerenciamento de um culto em base própria. Jogável em dupla no modo cooperativo local.",
-    "header": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header_2x.jpg?t=1786554901",
-    "capsule": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1313140/library_600x900_2x.jpg",
-    "screenshots": [
-      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1313140/19f32bb477a6e9d058e05193b4e282149bd70644/header_2x.jpg?t=1786554901",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_3bda2c2e740660fcde8c42eafab4cb7574ab54e6.1920x1080.jpg?t=1786554901",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_805babf3c8dec217798c836daea48a63b47c192b.1920x1080.jpg?t=1786554901",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_b26625d6f64a739ed1ddf832a5d26b665ab0619f.1920x1080.jpg?t=1786554901",
-      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/ss_90f238e89ab4c4500d3baee273419bd23f8e5f84.1920x1080.jpg?t=1786554901"
-    ],
-    "status": "wishlist",
-    "sessao": "Runs / Roguelite"
-  },
-  {
     "id": 620,
     "title": "PORTAL 2",
     "min": 1,
